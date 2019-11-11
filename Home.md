@@ -1,7 +1,7 @@
 Welcome to the vrai wiki!
 
-[Experiments]
+[[Experiments]]
 
-[Agent]
+[[Agent]]
 
-[Environment]
+[[Environment]]
