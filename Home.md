@@ -5,3 +5,7 @@ Welcome to the vrai wiki!
 [[Agent]]
 
 [[Environment]]
+
+---------
+
+[Presentation slides](https://github.com/oxai/vrai/wiki)
