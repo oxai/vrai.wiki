@@ -8,7 +8,7 @@ Sutton and Barto http://incompleteideas.net/book/the-book.html
 
 Algorithms: Q-learning, Actor-critic (AC3), PPO, TRPO, IMPALA, evolutionary algorithms (Evolution strategies).
 
-[[RL Software]]
+[[RL software]]
 
 _Newer ideas_
 
