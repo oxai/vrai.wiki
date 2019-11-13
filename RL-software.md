@@ -1,0 +1,5 @@
+https://github.com/astooke/rlpyt
+
+https://github.com/deepmind/trfl
+
+https://github.com/hill-a/stable-baselines
