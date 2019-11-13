@@ -3,10 +3,10 @@
 ### Literature Review
 What are some stuff AI can't do today that would make it more human? Seems like the answer is far from obvious to me
 
-* Botvinick. Simple meta-learning experiments in mamals are modeled by a simple LSTM learner (https://www.biorxiv.org/content/10.1101/295964v2.full)
-* Joshua Tenenbaum. Intuitive physics, intuitive psychology.
 * Pierre-Yves Oudeyer. Exploration [Computational Theories of Curiosity-Driven Learning
 ](https://arxiv.org/abs/1802.10546). Playground experiment ([paper](https://ieeexplore.ieee.org/abstract/document/4141061), [vid](https://www.youtube.com/watch?v=uAoNzHjzzys)) etc. 
+* Botvinick. Simple meta-learning experiments in mamals are modeled by a simple LSTM learner (https://www.biorxiv.org/content/10.1101/295964v2.full)
+* Joshua Tenenbaum. Intuitive physics, intuitive psychology.
 
 ### Random ideas
 - Tasks that are optimal to learn skills by curious agents:
