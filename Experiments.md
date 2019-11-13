@@ -1,4 +1,4 @@
-[edit me]
+[Edit me]
 
 ### Literature Review
 What are some stuff AI can't do today that would make it more human? Seems like the answer is far from obvious to me 
