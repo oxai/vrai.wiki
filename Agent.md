@@ -8,6 +8,8 @@ Sutton and Barto http://incompleteideas.net/book/the-book.html
 
 Algorithms: Q-learning, Actor-critic (AC3), PPO, TRPO, IMPALA, evolutionary algorithms (Evolution strategies).
 
+[[Software]]
+
 _Newer ideas_
 
 [RI Seminar : Pieter Abbeel : Deep Learning for Robotics](https://www.youtube.com/watch?v=WGza-jN4CZs)
