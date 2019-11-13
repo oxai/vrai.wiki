@@ -1,5 +1,6 @@
 [edit me]
 
+### Literature Review
 What are some stuff AI can't do today that would make it more human? Seems like the answer is far from obvious to me 
 
 * Botvinick. Simple meta-learning experiments in mamals are modeled by a simple LSTM learner (https://www.biorxiv.org/content/10.1101/295964v2.full)
