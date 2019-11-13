@@ -20,3 +20,6 @@ Some VRChat wizards https://mobile.twitter.com/momoma_creative
 https://mobile.twitter.com/VoxelKei
 https://mobile.twitter.com/CyanLaser
 
+_Procedural generation_
+
+[Infinite city using wave-function collapse algorithm!](https://twitter.com/marian42_/status/1193624490506371073)
