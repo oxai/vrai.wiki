@@ -2,8 +2,19 @@
 
 ----------
 
+### Ideology
+
+[Environments that scale to the real world](https://jsuarez5341.github.io/neural-mmo/build/html/ideology.html)
+
+### Interface development
+
+Inspiration: https://github.com/Unity-Technologies/ml-agents
+
+### Environment development
+
 NeosVR. Tutorials https://www.youtube.com/playlist?list=PLxAzjHbHvNcUvcajBsGW2VI6fyIWa4sVl (edited) 
 
 Some VRChat wizards https://mobile.twitter.com/momoma_creative
 https://mobile.twitter.com/VoxelKei
 https://mobile.twitter.com/CyanLaser
+
