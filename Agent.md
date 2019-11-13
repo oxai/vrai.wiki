@@ -48,7 +48,7 @@ Part of "learning to learn" is learning to explore the space of states and actio
 
 ### Imitation
 
-Seize the knowlege in other agents. Can "learn to imitate", as per above examples. But are the best methods for this. Hecc, we need to learn to learn to imitate. Hmm, not sure where we are heding with this. 𝕣𝕖𝕔𝕦𝕣𝕤𝕚𝕧𝕖 𝕝𝕖𝕒𝕣𝕟𝕚𝕟𝕘
+Seize the knowlege in other agents. Can "learn to imitate" (see e.g. [this paper](https://arxiv.org/abs/1802.01557)), as per above examples. But are the best methods for this. Hecc, we need to learn to learn to imitate. Hmm, not sure where we are heding with this. 𝕣𝕖𝕔𝕦𝕣𝕤𝕚𝕧𝕖 𝕝𝕖𝕒𝕣𝕟𝕚𝕟𝕘
 - Seizing natural language, in conjunction with demonstrations?
 
 
