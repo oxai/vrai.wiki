@@ -6,7 +6,8 @@ Botvinick. Simple meta-learning experiments in mamals are modeled by a simple LS
 
 Joshua Tenenbaum. Intuitive physics, intuitive psychology.
 
-Oudeyer. Exploration. Playground experiment (https://www.youtube.com/watch?v=uAoNzHjzzys) etc. 
+Pierre-Yves Oudeyer. Exploration [Computational Theories of Curiosity-Driven Learning
+](https://arxiv.org/abs/1802.10546). Playground experiment ([paper](https://ieeexplore.ieee.org/abstract/document/4141061), [vid](https://www.youtube.com/watch?v=uAoNzHjzzys)) etc. 
 Activities which are aimed at helping curious agents learn: children games, toys.
 
 ### Random ideas
