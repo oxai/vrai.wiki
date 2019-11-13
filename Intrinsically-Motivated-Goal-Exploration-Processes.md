@@ -23,11 +23,11 @@ The typical agent in Oudeyer’s experiments is a robot that begins by performin
 
 Think of the left blob here as the space of motor commands, and the right plane as the space of body gestures. The mapping is very non-uniform. It’s only very particular motor commands that map to most of the non-trivial gestures.
 
-![](https://ibb.co/JKr3289)
+![](https://i.ibb.co/nbQPf4F/Screenshot-from-2019-11-11-23-56-21.png)
 
 But now, imagine that the robot is in front of a joystick, which controls another robot arm, which if pushed the right way, will move a tennis ball
 
-![](https://ibb.co/gt6s3Sf)
+![](https://i.ibb.co/r5vnmxz/Screenshot-from-2019-11-11-23-58-14.png)
 
 Now, the space of motor commands that produce arm movements near the joystick, is small. But the space of movements that move the joystick is even smaller. And the space of movements that move the joystick in ways that move robotic arm in interesting ways is even smaller, and the space of movements that move the joystick kin ways that move arm in ways the move the ball, is ridiculously small. Think of a series of mappings like the one above, composed one after another. The mapping becomes more and more non-uniform. The space of motor commands mapping to movements of the ball is a super small fraction of all motor commands.
 
