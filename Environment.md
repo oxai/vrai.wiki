@@ -6,6 +6,8 @@
 
 [Environments that scale to the real world](https://jsuarez5341.github.io/neural-mmo/build/html/ideology.html)
 
+Social environments
+
 ### Interface development
 
 Inspiration: https://github.com/Unity-Technologies/ml-agents
