@@ -6,6 +6,8 @@ Sutton and Barto http://incompleteideas.net/book/the-book.html
 
 [Introduction to reinforcement learning (David Silver)](https://www.youtube.com/watch?v=2pWv7GOvuf0&list=PLqYmG7hTraZDM-OYHWgPebj2MfCFzFObQ)
 
+https://spinningup.openai.com/en/latest/
+
 Algorithms: Q-learning, Actor-critic (AC3), PPO, TRPO, IMPALA, evolutionary algorithms (Evolution strategies).
 
 [[RL software]]
