@@ -13,7 +13,7 @@ What are some stuff AI can't do today that would make it more human? Seems like 
 * Joshua Tenenbaum
   * Intuitive physics and intuitive psychology
 
-### Random ideas
+### Random Ideas
 - Tasks that are optimal to learn skills by curious agents:
   - Games (especially Children games)
     - Hide and seek (like [OpenAI's](https://openai.com/blog/emergent-tool-use/) but with humans!)
