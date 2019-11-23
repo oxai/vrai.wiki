@@ -28,7 +28,7 @@ VRChat
   * https://mobile.twitter.com/VoxelKei
   * https://mobile.twitter.com/CyanLaser
 * [VRChat Documentation Hub](https://docs.vrchat.com/docs/welcome-to-vrchat)
-* [VRChat C# API (Unofficial)](https://vrchatapi.github.io/)
+* [VRChat C# API (Unofficial)](https://vrchatapi.github.io/) Appears to use the HTTP protocol to send information to and receive information from the VRChat server. 
 
 _Procedural generation_
 [Infinite city using wave-function collapse algorithm!](https://twitter.com/marian42_/status/1193624490506371073)
