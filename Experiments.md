@@ -7,11 +7,14 @@ What are some stuff AI can't do today that would make it more human? Seems like 
   * Exploration ([Computational Theories of Curiosity-Driven Learning
 ](https://arxiv.org/abs/1802.10546))
   * Playground experiment ([Intrinsic Motivation Systems for Autonomous Mental Development](https://ieeexplore.ieee.org/abstract/document/4141061), [video](https://www.youtube.com/watch?v=uAoNzHjzzys)) etc. 
-  * Language Grounding through Social Interactions and Curiosity-Driven Multi-Goal Learning - https://arxiv.org/abs/1911.03219
+  * [Language Grounding through Social Interactions and Curiosity-Driven Multi-Goal Learning](https://arxiv.org/abs/1911.03219)
 * Jane Wang, Matthew Botvinick
   * Simple meta-learning experiments in mamals are modeled by a simple LSTM learner ([Prefrontal Cortex as a Meta-Reinforcement Learning System](https://www.biorxiv.org/content/10.1101/295964v2.full))
 * Joshua Tenenbaum
   * Intuitive physics and intuitive psychology
+* Causal Inference
+  * Judea Pearl: [The Book of Why: The New Science of Cause and Effect](https://www.amazon.co.uk/Book-Why-Science-Cause-Effect/dp/0241242630)
+  * Bernhard Scholkopf: [Causality for Machine Learning](https://arxiv.org/pdf/1911.10500.pdf)
 
 ### Random Ideas
 - Tasks that are optimal to learn skills by curious agents:
