@@ -33,5 +33,20 @@ VRChat
 _Procedural generation_
 [Infinite city using wave-function collapse algorithm!](https://twitter.com/marian42_/status/1193624490506371073)
 
+### Shaders 
+* Moar Wizards 
+  * Merlin: Merlin#0001 (Discord) 
+  * SCRN: SCRN#8008 
+  * 1001: rowrr#1001
+  * Neitri: Neitri#0001
+* References 
+  * [Real-time clock] (https://github.com/makitsune/realtime-clock): Shader reads from a 8x8 .png file to obtain the local time 
+  * [VRChat Unofficial Wiki](http://vrchat.wikidot.com/)
+  * [C# and Shader Tutorial](https://catlikecoding.com/unity/tutorials/)
+  * [The Book of Shaders](https://thebookofshaders.com/): Great resource for understanding the basics of shaders 
+  * [World Trigger Tutorials](https://www.youtube.com/playlist?list=PLIoLQ-8wanr9jQWDUIs_2zshaDD_Lg-9R)
+  * [SVM implemented in fragment shaders for VRChat](https://github.com/SCRN-VRC/Face-and-Object-Detection-for-VRChat)
+  * [Raymarched GPU Particles with Screenspace Physics](https://github.com/SCRN-VRC/Raymarched-GPU-Particles-with-Screenspace-Physics)
+  * [Collection of shaders for VRChat](https://github.com/netri/Neitri-Unity-Shaders)
 ### Curriculum Development
 
