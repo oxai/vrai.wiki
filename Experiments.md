@@ -16,6 +16,10 @@ What are some stuff AI can't do today that would make it more human? Seems like 
   * Judea Pearl: [The Book of Why: The New Science of Cause and Effect](https://www.amazon.co.uk/Book-Why-Science-Cause-Effect/dp/0241242630)
   * Bernhard Scholkopf: [Causality for Machine Learning](https://arxiv.org/pdf/1911.10500.pdf)
 
+[Virtual Reality for Artificial Intelligence: human-centered simulation for social science.](https://www.ncbi.nlm.nih.gov/pubmed/26799903)
+
+[Why and how to use virtual reality to study human social interaction: The challenges of exploring a new research landscape.](https://www.ncbi.nlm.nih.gov/pubmed/29504117)
+
 ### Random Ideas
 - Tasks that are optimal to learn skills by curious agents:
   - Games (especially Children games)
